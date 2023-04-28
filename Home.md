@@ -1,1 +1,3 @@
-Welcome to the sampleF1 wiki!
+|SI.NO|Name|ADDRESS|BRANCH|IMAGES|
+|-----|----|-------|------|------|
+|
